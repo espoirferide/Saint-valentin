@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="script.js" defer ></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Fira+Code:wght@300..700&family=Outfit:wght@100..900&family=Playwrite+CU+Guides&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+<style type="text/tailwindcss">
+    @theme{
+       --font-dancing-script : "Dancing Script", sans-serif;
+       --font-fira-code : "Fira Code", sans-serif;
+       --font-outfit : "Outfit", sans-serif;
+       --font-playwrite: "Playwrite Cuba Guides", static;
+    }
+</style>
+    <title>Celebrez l'Amour</title>
+</head>
+<body class="bg-[#FAB2D7] font-outfit text-white">
+     <header class="fixed left-1/2 -translate-x-1/2 top-0 z-50  mt-5 playlist">
+        <audio id="audio" src=""></audio>
+        <div class="border border-[#570615] bg-[#570615]  gap-10 px-8 py-3 rounded-full flex justify-center controls">
+        <a href="#">  <button id="prev"> <i class="bi bi-skip-backward-fill">   </i> </button> </a>
+        <a href="#"> <button id="play"> <i class="bi bi-play-fill"></i> </button></a>
+        <a href="#"> <button id="next"> <i class="bi bi-skip-forward-fill"></i> </button></a>
+        </div>
+        <ul id="songList">
+        </ul>
+     </header>
+     <section class="bg-cover bg-center bg-fixed h-[360px] mt-24 pt-20 px-4 md:px-8" 
+     style="background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('img/téléchargement.jpg');">
+       <div class="flex flex-col mb-3 gap-5">
+         <p class="font-dancing-script font-semibold text-[30px] md:text-[50px] md:w-[600px] mb-4">
+           Selon vous, c'est quoi l'amour. C'est quoi le vrai amour.
+        </p>
+      <a href="https://ngl.link/fefe42352"> <button class="border border-[#C5214E] bg-[#C5214E]  gap-10 px-8 py-3 rounded-full"> Repondez moi ici</button> </a> 
+       </div>
+     </section>
+     <section class="bg-white flex flex-col gap-5 md:flex-row py-5 my-10 p-2 lg:p-5">
+       <p class="font-dancing-script font-bold text-[30px] lg:text-[40px] text-[#C5214E]">
+        L'amour c'est le parfait équilibre entre l'intimité :ce sentiment de proximité et de confiance; la passion :cet attirance physique accompagné de  désir charnel et l'engagement : cette décision de rester ensemble et de construire un futur
+       </p>
+       <img src="img/peluche.jpg" alt="peluche" class="w-full h-[250px] lg:h-[300px]">
+     </section>
+     <section class="bg-cover bg-center bg-fixed bg-[url('img/bg.jpg')] py-2 px-3 lg:px-10 lg:py-4">
+       <p class="font-bold font-playwrite text-[30px] md:text-[40px] lg:text-[60px] text-[#570615] leading-tight lg:w-[900px]"> Il y a différentes manières d'aimer une personne, du moment que nous avons plusieurs types de personnes autour de nous
+        Tu as déjà aimé une personne sans savoir si c'était vraiment ce genre d'amour qu'il fallait entre vous.</p>
+        <h1 class="font-bold font-playwrite text-[25px] md:text-[30px] lg:text-[50px] text-[#9A1836] leading-tight"> Laisse d'éclairer sur ce point</h1>
+     </section>
+     <section class="flex flex-col gap-3 md:flex-row px-3 py-2 lg:py-5">
+      <div class="font-fira-code text-[#C5214E] py-4 px-5 text-xl md:w-[450px] lg:text-3xl lg:w-[600px] xl:text-5xl xl:w-[800px]">
+         Cette personne à laquelle tu n'as aucune liaison, juste une connaissance mais tu fais tout pour 
+         le voir reussir. C'est ça l'amour universelle. C'est la forme d'amour la plus élevée et la plus désintéressée.
+          Elle consiste à aimer quelqu'un  sans rien attendre en retour, même si la personne ne nous aime pas. 
+          C'est un amour de compassion et de don de soi, souvent associé à la spiritualité ou à la charité.
+      </div>
+      <div> <img src="img/connaissances.jpg" alt="connaissances" class="w-full py-4 h-[300px] rounded-xl md:h-[400px] lg:h-[600px] xl:h-[800px]"></div>
+     </section>
+     <section class="bg-[#EC5F9B] flex flex-col gap-3 md:flex-row-reverse px-3 py-2">
+         <div class="font-fira-code text-[#C5214E] py-4 px-5 text-xl md:w-[450px] lg:text-3xl lg:w-[600px] xl:text-5xl xl:w-[800px]">
+        Quand il y a respect mutuel, loyauté et partages d'intérêts,il s'agit de l'amitié. Contrairement à 
+        l'amour basé sur le charme, l'amitié ne se crée pas du jour au lendemain et aimer un ami, ça se construit
+        avec du temps. C'est le lien profond que l'on ressent pour des amis proches ou des partenaires avec qui 
+        l'on partage une grande complicité intellectuelle.
+        </div>
+      <div> <img src="img/Amigo….jpg" alt="amitiés" class="w-full py-4 h-[300px] md:h-[400px] lg:h-[600px] xl:h-[800px] rounded-xl"></div>
+     </section>
+      <section class="flex flex-col gap-3 md:flex-row px-3 py-2 lg:py-5">
+      <div class="font-fira-code text-[#C5214E] py-4 px-5 text-xl md:w-[450px] lg:text-3xl lg:w-[600px] xl:text-5xl xl:w-[800px]">
+      Sur les quatres types de liens qui peut unir des personnes, il y celui-ci qu'on ne choisit pas : La famille. L'amour envers un ou plusieurs membres de sa famille,
+      c'est ce sentiment protecteur et naturel, souvent celui qui unit les parents et les enfants. Il ne repose pas sur la passion ou le choix (on ne choisit pas sa famille), 
+      mais sur un sentiment d'appartenance et de sécurité. C'est une forme d'affection stable qui pardonne beaucoup.
+        </div>
+      <div> <img src="img/famille.jpg" alt="mifa" class="w-full h-[300px] py-4 md:h-[400px] lg:h-[600px] xl:h-[800px] rounded-xl"></div>
+     </section>
+     <section class="bg-[#9A1836] flex flex-col gap-3 md:flex-row-reverse px-3 py-2">
+         <div class="font-fira-code text-[#FAB2D7] py-4 px-5 text-xl md:w-[450px] lg:text-3xl lg:w-[600px] xl:text-5xl xl:w-[800px]">
+        Ce sentiment qui vous donne un mélange de joie, d'aisance et de bonheur quand vous voyez une personne
+        qui augmente les battements de votre coeur : c'est l'amour. Cette l'amour tel qu'on le voit souvent au cinéma : intense, physique et passionné. Il est lié au désir, à la beauté et à l'attraction charnelle.
+         C'est une force puissante mais parfois instable, car elle dépend beaucoup de l'émotion du moment et de l'apparence.
+      </div>
+      <div> <img src="img/amour.jpg" alt="amour" class="w-full h-[300px] py-4 md:h-[400px] lg:h-[600px] xl:h-[800px] rounded-xl"></div>
+     </section>
+       <section class="p-10 flex flex-col md:flex-row md:gap-5">
+    <div class="max-w-md mx-auto  p-6 rounded-lg shadow-lg md:w-[400px] lg:w-[800px]">
+        <h2 class="text-xl font-bold mb-4 lg:text-3xl">Declarez votre amour à quelqu'un. Vous écrivez votre message, suivi des coordonnés (nom et numéro) whatsapp de votre destinataire.</h2>
+        
+        <textarea id="userMessage" class="w-full border p-2 rounded mb-4" placeholder="Tapez votre message ici..."></textarea>
+        
+        <button onclick="sendToWhatsApp()" class="bg-[#25D366] cursor-pointer text-white px-6 py-2 rounded-full font-bold w-full">
+            Envoyer via WhatsApp
+        </button>
+    </div>
+    <div> <img src="img/supprise.jpg" alt="supprise" class="w-full h-[300px] lg:w-[800px] lg:h-[500px] rounded-xl "></div>
+</section>
+<footer class="bg-[#570615]">
+ <p class="pt-10  pb-2 px-2 font-bold font-dancing-script md:text-[30px] md:px-5 text-[20px]">
+    Pas besoin d'attendre une date, j'ai pas fais ça pour le 14 février. <br>
+   Pas besoin d'être en couple, l'amour concerne, ton amie et ta famille aussi <br>
+   Pas besoin d'une occasion spéciale, l'amour c'est pour tout les jours et pour tout le temps. <br>
+   Je l'ai pas fait pour une date, je l'ai fait pour l'amour de tout les jours
+ </p>
+<div class="flex flex-col gap-3 justify-center items-center">
+   <button class="border-b border-[#FAB2D7]  w-[80%]"></button>
+   <h6>Realisé par Fefe</h6>
+</div>
+</footer>
+</body>
+</html>
