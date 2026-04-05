@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <script src="script.js" defer ></script>
+    <script src="script.js" ></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Fira+Code:wght@300..700&family=Outfit:wght@100..900&family=Playwrite+CU+Guides&display=swap" rel="stylesheet">
@@ -24,9 +24,9 @@
      <header class="fixed left-1/2 -translate-x-1/2 top-0 z-50  mt-5 playlist">
         <audio id="audio" src=""></audio>
         <div class="border border-[#570615] bg-[#570615]  gap-10 px-8 py-3 rounded-full flex justify-center controls">
-        <a href="#">  <button id="prev"> <i class="bi bi-skip-backward-fill">   </i> </button> </a>
-        <a href="#"> <button id="play"> <i class="bi bi-play-fill"></i> </button></a>
-        <a href="#"> <button id="next"> <i class="bi bi-skip-forward-fill"></i> </button></a>
+        <a href="#"><button id="prev"><i class="bi bi-skip-backward-fill"></i></button></a>
+        <a href="#"><button id="play"><i class="bi bi-play-fill"></i></button></a>
+        <a href="#"><button id="next"><i class="bi bi-skip-forward-fill"></i></button></a>
         </div>
         <ul id="songList">
         </ul>
@@ -37,19 +37,19 @@
          <p class="font-dancing-script font-semibold text-[30px] md:text-[50px] md:w-[600px] mb-4">
            Selon vous, c'est quoi l'amour. C'est quoi le vrai amour.
         </p>
-      <a href="https://ngl.link/fefe42352"> <button class="border border-[#C5214E] bg-[#C5214E]  gap-10 px-8 py-3 rounded-full"> Repondez moi ici</button> </a> 
+      <a href="https://ngl.link/fefe42352" class="border border-[#C5214E] bg-[#C5214E] hover:bg-[#570615] transition-all duration-300 ease-out w-fit lg:text-2xl px-8 py-3 rounded-full">Repondez moi ici</a> 
        </div>
      </section>
      <section class="bg-white flex flex-col gap-5 md:flex-row py-5 my-10 p-2 lg:p-5">
        <p class="font-dancing-script font-bold text-[30px] lg:text-[40px] text-[#C5214E]">
-        L'amour c'est le parfait équilibre entre l'intimité :ce sentiment de proximité et de confiance; la passion :cet attirance physique accompagné de  désir charnel et l'engagement : cette décision de rester ensemble et de construire un futur
+        L'amour c'est le parfait équilibre entre l'intimité :ce sentiment de proximité et de confiance; la passion :cet attirance physique accompagné de  désir charnel et l'engagement : cette décision de rester ensemble et de construire un futur.
        </p>
        <img src="img/peluche.jpg" alt="peluche" class="w-full h-[250px] lg:h-[300px]">
      </section>
      <section class="bg-cover bg-center bg-fixed bg-[url('img/bg.jpg')] py-2 px-3 lg:px-10 lg:py-4">
-       <p class="font-bold font-playwrite text-[30px] md:text-[40px] lg:text-[60px] text-[#570615] leading-tight lg:w-[900px]"> Il y a différentes manières d'aimer une personne, du moment que nous avons plusieurs types de personnes autour de nous
+       <p class="font-bold font-playwrite text-[30px] md:text-[40px] lg:text-[60px] text-[#570615] leading-tight lg:w-[900px]"> Il y a différentes manières d'aimer une personne, du moment que nous avons plusieurs types de personnes autour de nous. <br>
         Tu as déjà aimé une personne sans savoir si c'était vraiment ce genre d'amour qu'il fallait entre vous.</p>
-        <h1 class="font-bold font-playwrite text-[25px] md:text-[30px] lg:text-[50px] text-[#9A1836] leading-tight"> Laisse d'éclairer sur ce point</h1>
+        <h1 class="font-bold font-playwrite text-[25px] md:text-[30px] lg:text-[50px] text-[#9A1836] leading-tight"> Laisse d'éclairer sur ce point...</h1>
      </section>
      <section class="flex flex-col gap-3 md:flex-row px-3 py-2 lg:py-5">
       <div class="font-fira-code text-[#C5214E] py-4 px-5 text-xl md:w-[450px] lg:text-3xl lg:w-[600px] xl:text-5xl xl:w-[800px]">
@@ -100,13 +100,16 @@
 <footer class="bg-[#570615]">
  <p class="pt-10  pb-2 px-2 font-bold font-dancing-script md:text-[30px] md:px-5 text-[20px]">
     Pas besoin d'attendre une date, j'ai pas fais ça pour le 14 février. <br>
-   Pas besoin d'être en couple, l'amour concerne, ton amie et ta famille aussi <br>
+   Pas besoin d'être en couple, l'amour concerne, ton amie et ta famille aussi. <br>
    Pas besoin d'une occasion spéciale, l'amour c'est pour tout les jours et pour tout le temps. <br>
-   Je l'ai pas fait pour une date, je l'ai fait pour l'amour de tout les jours
+   Je l'ai pas fait pour une date, je l'ai fait pour l'amour de tout les jours.
  </p>
 <div class="flex flex-col gap-3 justify-center items-center">
    <button class="border-b border-[#FAB2D7]  w-[80%]"></button>
-   <h6>Realisé par Fefe</h6>
+   <div class="flex justify-between w-[80%]">
+    <h6>© Celabrate Love.   February 2026</h6>
+     <h6>Realisé par <a href="#">Fefe</a></h6>
+   </div>
 </div>
 </footer>
 </body>
